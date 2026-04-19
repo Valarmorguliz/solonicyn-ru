@@ -57,7 +57,7 @@ function updateBadgeText() {
     // Это число будет одинаково весь месяц
     const seed = year * 12 + month;
     const random = (seed * 9301 + 49297) % 233280;
-    const places = 3 + (random % 4); // от 3 до 6
+    const places = 3 + (random % 3); // от 3 до 5
     const placesWord = declensionPlaces(places);
     
     // Обновляем текст
