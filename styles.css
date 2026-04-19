@@ -41,7 +41,7 @@ body { margin-top: 90px; }
 .help-header { background: linear-gradient(135deg, #4A90A4, #6B9080); color: white; padding: 40px; border-radius: 25px; text-align: center; margin-bottom: 50px; }
 .help-list { list-style: none; padding: 0; }
 .help-list li { background: #F8FAFB; padding: 30px; border-radius: 15px; margin-bottom: 20px; border-left: 5px solid #4A90A4; font-size: 16px; line-height: 1.8; color: #34495E; }
-.help-list i { margin-right: 10px; }
+.help-list i { margin-right: 10px; color: #4A90A4; font-size: 28px; }
 
 .problem-section { padding: 80px 0; background: #F8FAFB; }
 .section-title { text-align: center; margin-bottom: 60px; }
@@ -297,3 +297,23 @@ img {
     color: #4A90A4;
     text-decoration: underline;
 }
+
+.subconscious-section { padding: 80px 0; background: white; }
+.subconscious-content { max-width: 1000px; margin: 0 auto; }
+.subconscious-content h2 { font-size: 42px; margin-bottom: 30px; color: #2C3E50; }
+.subconscious-content p { font-size: 18px; color: #34495E; margin-bottom: 25px; line-height: 1.8; }
+
+.metaphor-box { background: linear-gradient(135deg, rgba(74, 144, 164, 0.08), rgba(107, 144, 128, 0.08)); border-left: 5px solid #4A90A4; border-radius: 15px; padding: 35px; margin: 35px 0; }
+.metaphor-box h3 { font-size: 24px; color: #4A90A4; margin-bottom: 20px; }
+.metaphor-box p { font-size: 17px; color: #34495E; margin-bottom: 15px; line-height: 1.8; }
+.metaphor-box p strong { color: #2C3E50; font-weight: 600; }
+
+.consultation-info-section { padding: 80px 0; background: linear-gradient(135deg, #4A90A4, #6B9080); color: white; }
+.help-header { background: rgba(255,255,255,0.1); border-radius: 20px; padding: 40px; margin-bottom: 40px; }
+.help-header h2 { font-size: 38px; color: white; margin-bottom: 20px; }
+.help-header p { font-size: 18px; color: rgba(255,255,255,0.9); }
+.consultation-info-box { background: white; color: #34495E; border-radius: 20px; padding: 40px; }
+.consultation-info-box h3 { font-size: 28px; color: #4A90A4; margin-bottom: 20px; }
+.consultation-info-box p { font-size: 17px; color: #34495E; line-height: 1.8; }
+
+.rutube-video-wrapper { max-width: 800px; margin: 40px auto; border-radius: 20px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.3); }
